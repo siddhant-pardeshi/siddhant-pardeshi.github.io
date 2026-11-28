@@ -1,7 +1,7 @@
 {
   "source": "github-api",
   "owner": "siddhant-pardeshi",
-  "fetchedAt": "2026-11-28T18:18:54.384Z",
+  "fetchedAt": "2026-11-28T23:47:38.877Z",
   "repos": {
     "BankNest": {
       "stars": 0,
@@ -29,6 +29,14 @@
     }
   },
   "more": [
+    {
+      "name": "SecondMission",
+      "url": "https://github.com/siddhant-pardeshi/SecondMission",
+      "description": "🎖️ Military service skills, translated into civilian careers — voice-first EN/HI/MR · 🛡 Privacy Guard redacts classified details before AI · Pune Hacks 2026 · PS 08",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-11-28T21:04:56Z"
+    },
     {
       "name": "IDCPUNE26",
       "url": "https://github.com/siddhant-pardeshi/IDCPUNE26",
@@ -84,14 +92,6 @@
       "stars": 1,
       "language": "JavaScript",
       "pushedAt": "2026-11-08T21:44:32Z"
-    },
-    {
-      "name": "jallekha",
-      "url": "https://github.com/siddhant-pardeshi/jallekha",
-      "description": "JalLekha — water delivery & consumption reconciliation for campuses and housing societies (Seva First Innovation Challenge 2026, Team SevaForge)",
-      "stars": 0,
-      "language": "TypeScript",
-      "pushedAt": "2026-11-05T18:02:37Z"
     }
   ]
 }
