@@ -1,7 +1,7 @@
 {
   "source": "github-api",
   "owner": "siddhant-pardeshi",
-  "fetchedAt": "2026-11-28T10:17:47.579Z",
+  "fetchedAt": "2026-11-28T18:18:54.384Z",
   "repos": {
     "BankNest": {
       "stars": 0,
@@ -24,7 +24,7 @@
       "forks": 0,
       "language": "TypeScript",
       "description": "🏆 4th Place · Top-10 Finalist — OpenAI DevDay Exchange Metro Hackathon Pune. MetroMind — AI commute copilot and civic toolkit for the Pune Metro (Urban Mobility track, Codex Dayline)",
-      "pushedAt": "2026-11-27T14:28:33Z",
+      "pushedAt": "2026-11-28T13:45:01Z",
       "htmlUrl": "https://github.com/siddhant-pardeshi/MetroMind"
     }
   },
@@ -35,7 +35,7 @@
       "description": "Build Your First AI Agent - IDC Pune Community Connect (Gemini support-ticket agent)",
       "stars": 0,
       "language": "Python",
-      "pushedAt": "2026-11-28T07:17:34Z"
+      "pushedAt": "2026-11-28T16:34:48Z"
     },
     {
       "name": "company-linkedin-url-finder",
