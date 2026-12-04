@@ -1,7 +1,7 @@
 {
   "source": "github-api",
   "owner": "siddhant-pardeshi",
-  "fetchedAt": "2026-12-03T18:04:53.292Z",
+  "fetchedAt": "2026-12-04T09:37:20.506Z",
   "repos": {
     "BankNest": {
       "stars": 0,
@@ -24,18 +24,26 @@
       "forks": 0,
       "language": "TypeScript",
       "description": "🏆 4th Place · Top-10 Finalist — OpenAI DevDay Exchange Metro Hackathon Pune. MetroMind — AI commute copilot and civic toolkit for the Pune Metro (Urban Mobility track, Codex Dayline)",
-      "pushedAt": "2026-12-03T04:26:01Z",
+      "pushedAt": "2026-12-04T05:38:37Z",
       "htmlUrl": "https://github.com/siddhant-pardeshi/MetroMind"
     }
   },
   "more": [
     {
+      "name": "LeadScout",
+      "url": "https://github.com/siddhant-pardeshi/LeadScout",
+      "description": "Find decision-makers at any company and export them to a clean 10-column CSV — Chrome/Edge extension for B2B prospecting.",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-03T19:30:12Z"
+    },
+    {
       "name": "SecondMission",
       "url": "https://github.com/siddhant-pardeshi/SecondMission",
-      "description": "🎖️ Military service skills, translated into civilian careers — voice-first EN/HI/MR · 🛡 Privacy Guard redacts classified details before AI · Pune Hacks 2026 · PS 08",
+      "description": "Voice-first career translator for veterans — Privacy Guard screens service details on-device, then drafts civilian resumes, pathways and interview prep. EN·हिंदी·मराठी. Built at Pune Hacks 2026 (PS 08).",
       "stars": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-03T17:54:30Z"
+      "pushedAt": "2026-12-03T19:14:04Z"
     },
     {
       "name": "IDCPUNE26",
@@ -52,14 +60,6 @@
       "stars": 0,
       "language": "TypeScript",
       "pushedAt": "2026-11-27T05:11:19Z"
-    },
-    {
-      "name": "LeadScout",
-      "url": "https://github.com/siddhant-pardeshi/LeadScout",
-      "description": "Find decision-makers at any company and export them to a clean 10-column CSV — Chrome/Edge extension for B2B prospecting.",
-      "stars": 1,
-      "language": "JavaScript",
-      "pushedAt": "2026-11-26T05:32:09Z"
     },
     {
       "name": "cinetray",
