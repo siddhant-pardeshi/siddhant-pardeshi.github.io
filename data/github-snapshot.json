@@ -1,7 +1,7 @@
 {
   "source": "github-api",
   "owner": "siddhant-pardeshi",
-  "fetchedAt": "2026-12-04T09:37:20.506Z",
+  "fetchedAt": "2026-12-05T01:05:48.293Z",
   "repos": {
     "BankNest": {
       "stars": 0,
@@ -32,10 +32,10 @@
     {
       "name": "LeadScout",
       "url": "https://github.com/siddhant-pardeshi/LeadScout",
-      "description": "Find decision-makers at any company and export them to a clean 10-column CSV — Chrome/Edge extension for B2B prospecting.",
+      "description": "Paste a list of companies and get their decision-makers back as one clean 10-column CSV, filterable by designation (CTO, CEO, founder…). Chrome/Edge extension. Nothing invented: a cell is filled only when a source published it.",
       "stars": 1,
       "language": "JavaScript",
-      "pushedAt": "2026-12-03T19:30:12Z"
+      "pushedAt": "2026-12-04T21:50:52Z"
     },
     {
       "name": "SecondMission",
