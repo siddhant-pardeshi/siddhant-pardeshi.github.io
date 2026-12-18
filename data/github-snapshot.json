@@ -1,7 +1,7 @@
 {
   "source": "github-api",
   "owner": "siddhant-pardeshi",
-  "fetchedAt": "2026-12-18T15:18:22.449Z",
+  "fetchedAt": "2026-12-18T19:52:37.549Z",
   "repos": {
     "BankNest": {
       "stars": 0,
@@ -29,6 +29,14 @@
     }
   },
   "more": [
+    {
+      "name": "alcovia-sde-intern-take-home",
+      "url": "https://github.com/siddhant-pardeshi/alcovia-sde-intern-take-home",
+      "description": "Alcovia SDE intern take-home: eight HTTP tools (FastAPI) an LLM can call for teens, parents and coaches. Scope is decided before any lookup, so a refusal does not reveal whether a record exists; one envelope, four error codes; allow-listed responses. Live demo: alcovia-tools-eight.vercel.app",
+      "stars": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-18T19:07:59Z"
+    },
     {
       "name": "commonground",
       "url": "https://github.com/siddhant-pardeshi/commonground",
@@ -84,14 +92,6 @@
       "stars": 0,
       "language": "TypeScript",
       "pushedAt": "2026-11-19T22:07:51Z"
-    },
-    {
-      "name": "india-helpline",
-      "url": "https://github.com/siddhant-pardeshi/india-helpline",
-      "description": "Verified emergency & helpline numbers for India — 112 first, every number sourced, works offline, zero tracking. English + हिंदी.",
-      "stars": 1,
-      "language": "JavaScript",
-      "pushedAt": "2026-11-10T14:54:18Z"
     }
   ]
 }
